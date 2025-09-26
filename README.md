@@ -1,6 +1,6 @@
 # GGST Tournament Utilities — Backend (API)
 
-API em Flask para organizar competidores (Challengers) e personagens (Character) do jogo Guilty Gear -Strive-. Ela expõe endpoints para cadastrar, listar, atualizar e remover competidores, além de listar/cadastrar personagens. A documentação interativa é servida automaticamente via Flask OpenAPI 3. Este projeto corresponde à parte de Backend de um MVP desenvolvido para o curso “Engenharia de Software — Sprint: Desenvolvimento Full Stack Básico” da PUC-Rio.
+API em Flask para organizar competidores (Challengers) e personagens (Characters) do jogo Guilty Gear -Strive-. Ela expõe endpoints para cadastrar, listar, atualizar e remover competidores, além de listar/cadastrar personagens. A documentação interativa é servida automaticamente via Flask OpenAPI 3. Este projeto corresponde à parte de Backend de um MVP desenvolvido para o curso “Engenharia de Software — Sprint: Desenvolvimento Full Stack Básico” da PUC-Rio.
 
 ## Principais recursos
 
